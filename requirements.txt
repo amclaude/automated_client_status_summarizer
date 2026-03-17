@@ -1,0 +1,6 @@
+# Client Status Analyzer — Mortgage Pipeline
+# Python dependencies
+
+requests
+python-dotenv
+openai
